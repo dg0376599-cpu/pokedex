@@ -1,0 +1,521 @@
+*{
+    
+   
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Pixelify Sans", sans-serif;;
+}
+body{
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    box-sizing: border-box;
+    background-color: #dfc5c5;
+    overflow-x: hidden;
+
+  
+}
+/* en esta parte defino los colores principales*/
+:root {
+    --grass: #3DA224;
+    --normal: #A0A2A0;
+    --fire: #E72324;
+    --water: #2481F0;
+    --electric: #FAC100;
+    --ice: #3DD9FF;
+    --fighting: #FF8100;
+    --poison: #923FCC;
+    --ground: #92501B;
+    --flying: #82BAF0;
+    --psychic: #EF3F7A;
+    --bug: #92A112;
+    --rock: #B0AB82;
+    --ghost: #713F71;
+    --dark: #4F3F3D;
+    --dragon: #4f60e2;
+    --steel: #60A2B9;
+    --fairy: #EF71F0;
+}
+.imagendere{
+   transform: translateX(900px) translateY(-200px);
+    width: auto;       
+    height: auto;      
+    opacity: 0.8;
+    z-index: -2;   
+    position: fixed;
+}
+.imageniz{
+    transform: translateX(-200px) translateY(200px);
+    width: auto;       
+    height: 600px;      
+    opacity: 0.7;
+    z-index: -2;  
+position: fixed;
+ }
+ .container1{
+    display: flex;
+    padding: 20px;
+    align-items: center;
+ }
+
+ .poke{
+    font-size: 50px;
+    font-weight: 500;
+    color: #FFCC0A;
+ }
+.buscarmipokemon{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(650px, 1fr));
+}
+.navdepokemon{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 30px;
+    list-style-type: none;
+    margin-left: 10px;
+}
+ .botontodos{
+background-color: gray;
+border: none;
+border-radius: 20px;
+padding: 3px;
+font-weight: 200;
+font-size: 15px;
+cursor: pointer;
+
+ }
+.boton-activo{
+    transform: scale(1.4); 
+    box-shadow: 0 0 15px rgba(255, 202, 40, 0.7);
+    z-index: 10;
+    transition: all 0.3s ease;
+    
+} 
+
+.botonacero{
+    background-color:var(--steel);
+border: none;
+border-radius: 20px;
+padding: 3px;
+color: whitesmoke;
+font-weight: 200;
+font-size: 17px;
+cursor: pointer;
+transition: transform 0.5s ease;
+}
+
+.botonagua{background-color: var(--water);
+border: none;
+border-radius: 20px;
+padding: 3px;
+font-weight: 200;
+font-size: 17px;
+cursor: pointer;
+transition: transform 0.5s ease;
+}
+.botonbicho{background-color: var(--bug);
+border: none;
+border-radius: 20px;
+padding: 3px;
+font-weight: 200;
+font-size: 17px;
+cursor: pointer;
+transition: transform 0.5s ease;
+}
+.botondragon{background-color: var(--dragon);
+border: none;
+border-radius: 20px;
+padding: 3px;
+font-weight: 200;
+font-size: 17px;
+cursor: pointer;
+transition: transform 0.5s ease;
+}
+.botonelectrico{background-color: var(--electric);
+border: none;
+border-radius: 20px;
+padding: 3px;
+font-weight: 200;
+font-size: 17px;
+cursor: pointer;
+transition: transform 0.5s ease;
+}
+.botonfantasma{background-color: var(--ghost);
+border: none;
+border-radius: 20px;
+padding: 3px;
+font-weight: 200;
+font-size: 17px;
+cursor: pointer;
+transition: transform 0.5s ease;
+}
+.botonfuego{background-color: var(--fire);
+border: none;
+border-radius: 20px;
+padding: 3px;
+font-weight: 200;
+font-size: 17px;
+cursor: pointer;
+transition: transform 0.5s ease;
+}
+.botonhada{background-color: var(--fairy);
+border: none;
+border-radius: 20px;
+padding: 3px;
+font-weight: 200;
+font-size: 17px;
+cursor: pointer;
+transition: transform 0.5s ease;
+}
+.botonhielo{background-color: var(--ice);
+border: none;
+border-radius: 20px;
+padding: 3px;
+font-weight: 200;
+font-size: 17px;
+cursor: pointer;
+transition: transform 0.5s ease;
+}
+.botonlucha{background-color: var(--fighting);
+border: none;
+border-radius: 20px;
+padding: 3px;
+font-weight: 200;
+font-size: 17px;
+cursor: pointer;
+transition: transform 0.5s ease;
+}
+.botonnormal{background-color: var(--normal);
+border: none;
+border-radius: 20px;
+padding: 3px;
+font-weight: 200;
+font-size: 17px;
+cursor: pointer;
+transition: transform 0.5s ease;
+}
+.botonplanta{background-color: var(--grass);
+border: none;
+border-radius: 20px;
+padding: 3px;
+font-weight: 200;
+font-size: 17px;
+cursor: pointer;
+transition: transform 0.5s ease;
+}
+.botonpsi{background-color: var(--psychic);
+border: none;
+border-radius: 20px;
+padding: 3px;
+font-weight: 200;
+font-size: 17px;
+cursor: pointer;
+transition: transform 0.5s ease;
+}
+.botonroca{background-color: var(--rock);
+border: none;
+border-radius: 20px;
+padding: 3px;
+font-weight: 200;
+font-size: 17px;
+cursor: pointer;
+transition: transform 0.5s ease;
+}
+.botonsiniestro{background-color: var(--dark);
+border: none;
+border-radius: 20px;
+padding: 3px;
+font-weight: 200;
+font-size: 17px;
+cursor: pointer;
+transition: transform 0.5s ease;
+}
+.botontierra{background-color: var(--ground);
+border: none;
+border-radius: 20px;
+padding: 3px;
+font-weight: 200;
+font-size: 17px;
+cursor: pointer;
+transition: transform 0.5s ease;
+}
+.botonveneno{background-color: var(--poison);
+border: none;
+border-radius: 20px;
+padding: 3px;
+font-weight: 200;
+font-size: 17px;
+cursor: pointer;
+transition: transform 0.5s ease;
+}
+.botonvolador{background-color: var(--flying);
+border: none;
+border-radius: 20px;
+padding: 3px;
+font-weight: 200;
+font-size: 17px;
+cursor: pointer;
+transition: transform 0.5s ease;
+}
+.buscador{
+    margin-top: 50px;
+display: grid;
+    justify-content: center;
+}
+.contenedors{
+
+   display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  
+    gap: 40px;
+    padding: 50px 100px;
+      
+
+}
+
+.card{
+    box-sizing: border-box;
+    overflow: hidden;
+    grid-column: auto;
+    background-color: white;
+    border-radius: 20px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: -4px -4px  5px 1px #c55f6d;
+   width: 220px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease; 
+    cursor: pointer;
+    
+}
+.card:hover{
+transform: scale(1.1);
+}
+.tipos{
+
+}
+.mon{
+    
+ max-width: 700px;
+ height: 200px;
+background-color: #ececec;
+border-radius: 200px;
+margin-top: 40px;
+object-fit: contain;
+}
+.nombreh3{
+
+  
+}
+.iid{
+
+    color: #2c2c2c;
+    z-index: 1;
+   font-size: 60px;
+   margin-top: -10px;
+   position: absolute;
+   opacity: 0.5;
+   letter-spacing: 0.001px;
+}
+
+.grass{
+    background-color: var(--grass);
+
+    border-radius: 20px;
+    padding: 5px;
+}
+.normal{
+    border-radius: 20px;
+    padding: 5px;
+background-color: var(--normal)
+}
+
+.fire{
+    border-radius: 20px;
+    padding: 5px;
+background-color: var(--fire);
+}
+
+.water{
+    border-radius: 20px;
+    padding: 5px;
+background-color: var(--water);
+}
+
+.electric{
+    border-radius: 20px;
+    padding: 5px;
+background-color: var(--electric);
+}
+
+.ice{
+    border-radius: 20px;
+    padding: 5px;
+background-color: var(--ice);
+}
+
+.fighting{
+    border-radius: 20px;
+    padding: 5px;
+background-color: var(--fighting)
+}
+
+.poison
+{
+    border-radius: 20px;
+    padding: 5px;
+    background-color: var(--poison);
+    
+}
+
+.ground{
+    border-radius: 20px;
+    padding: 5px;
+background-color: var(--ground)
+}
+
+.flying{
+    border-radius: 20px;
+    padding: 5px;
+background-color: var(--flying)
+}
+
+.psychic{
+    border-radius: 20px;
+    padding: 5px;
+background-color: var(--psychic)
+}
+
+.bug{
+    border-radius: 20px;
+    padding: 5px;
+background-color: var(--bug)
+}
+
+.rock{
+    border-radius: 20px;
+    padding: 5px;
+background-color: var(--rock)
+}
+
+.ghost{
+    border-radius: 20px;
+    padding: 5px;
+background-color: var(--ghost)
+}
+
+.dark{
+    border-radius: 20px;
+    padding: 5px;
+background-color: var(--dark)
+}
+
+.dragon{
+    border-radius: 20px;
+    padding: 5px;
+background-color: var(--dragon)
+}
+
+.steel{
+    border-radius: 20px;
+    padding: 5px;
+    background-color:var(--steel);
+
+}
+
+.fairy{
+    border-radius: 20px;
+    padding: 5px;
+background-color: var(--fairy)
+}
+
+.hidden {
+    display: none !important;
+}
+
+.bus{
+    background-color: #E72324;
+    border: none;
+    border-radius: 20px;
+    padding: 5px;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+#estadisticas {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: index 9999;
+  
+}
+
+.ocultar{
+    display: none;
+}
+
+.cuadrosta {
+  background-color: #FFCC0A;
+  padding: 20px;
+  border-radius: 10px;
+  min-width: 250px;
+  text-align: center;
+   position: fixed;   
+   top: 20px;         
+    right: 20px;       
+    width: 250px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: rgb(109, 109, 109);
+  justify-content: center;
+  align-items: center;
+  z-index: index 9999;
+}
+.observador{
+   
+    height: 100px;
+    width: 100%;
+}
+
+
+
+
+
+
+@media(max-width: 700px) {
+
+.buscarmipokemon{
+    display: grid;
+        grid-template-columns: repeat(2, 1fr); 
+        gap: 5px;
+}
+.po{
+ 
+    padding: 10px;
+}
+.card{
+    
+       width: 90%;       
+        font-size: 14px;
+}
+
+
+#buscar{
+    display: block;    
+        margin: 10px auto;
+        width: 100%;
+    display: grid;
+    justify-content: start;
+}
+.container1{
+    width: 90%;
+    text-align: center;
+}
+}
+.card.doble-tipo {
+   
+    background: linear-gradient(135deg, var(--color1) 50%, var(--color2) 50%) !important;
+}
